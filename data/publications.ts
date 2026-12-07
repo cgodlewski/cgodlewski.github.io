@@ -1,6 +1,7 @@
 export type Publication = { year: number; citation: string; doi?: string; companion?: string };
 
 export const publications: Publication[] = [
+  { year: 2026, citation: 'Loan Loss Provisions and Income Smoothing during the Covid 19 Crisis: Evidence from European Banks (with M. Olszak and G. Bachurewicz), Central European Journal of Economic Modelling and Econometrics 18(2), 133-173.', doi: 'https://doi.org/10.24425/cejeme.2026.16896' },
   { year: 2026, citation: 'Macroprudential Policy and Net Interest Margins in European banks (with M. Olszak, I. Kowalska and A. Paciorek), Journal of Financial Services Research 70, 1-52.', doi: 'https://doi.org/10.1007/s10693-025-00449-x' },
   { year: 2026, citation: 'Fiscal Support, QE and Income-smoothing in European Banks during the COVID-19 Crisis (with M. Olszak and G.R. Bachurewicz), Comparative Economic Research. Central and Eastern Europe 29, 1.', doi: 'https://doi.org/10.18778/1508-2008.29.05' },
   { year: 2026, citation: 'Tales that Cost: Folklore and Bank Loan Spreads (with L. Weill), International Review of Financial Analysis 111, 105100.', doi: 'https://doi.org/10.1016/j.irfa.2026.105100', companion: 'https://cgodlewski.github.io/tales-that-cost-companion/' },
